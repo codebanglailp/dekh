@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Sourvie! - Afia Akter Sourvie</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FF4081;
+            --secondary: #7C4DFF;
+            --accent: #00BCD4;
+            --light: #FFF5F8;
+            --dark: #333333;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --radius: 20px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #f8f9fa 100%);
+            color: var(--dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header Styles */
+        .header {
+            text-align: center;
+            padding: 40px 20px;
+            margin-bottom: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 100%;
+            background: linear-gradient(45deg, rgba(255, 64, 129, 0.05), rgba(124, 77, 255, 0.05));
+            z-index: -1;
+        }
+
+        .birthday-title {
+            font-size: 2.8rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .name-highlight {
+            display: inline-block;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+
+        .birth-date {
+            display: inline-block;
+            background: white;
+            padding: 12px 25px;
+            border-radius: 50px;
+            box-shadow: var(--shadow);
+            margin-top: 15px;
+            font-size: 1.1rem;
+            color: #666;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .birth-date i {
+            color: var(--primary);
+            margin-right: 8px;
+        }
+
+        /* Main Content Grid */
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        /* Card Section */
+        .card-section {
+            background: white;
+            border-radius: var(--radius);
+            padding: 35px;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(0, 0, 0, 0.03);
+            transition: var(--transition);
+            height: fit-content;
+        }
+
+        .card-section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: var(--dark);
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            border-radius: 2px;
+        }
+
+        .birthday-card {
+            background: linear-gradient(135deg, #FFF9FB 0%, #FFFFFF 100%);
+            border-radius: 15px;
+            padding: 30px;
+            border: 1px solid rgba(255, 64, 129, 0.15);
+            margin-bottom: 25px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .birthday-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+        }
+
+        .message {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: #444;
+            text-align: justify;
+            margin-bottom: 30px;
+        }
+
+        .signatures {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .signature-box {
+            text-align: center;
+            padding: 15px 25px;
+            background: #F8F9FF;
+            border-radius: 12px;
+            flex: 1;
+            min-width: 140px;
+            transition: var(--transition);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid transparent;
+        }
+
+        /* লাফানো বাটন এনিমেশন */
+        .signature-box.jumping {
+            animation: jumpAnimation 0.8s ease-in-out infinite alternate;
+            border-color: var(--primary);
+        }
+
+        .signature-box:hover {
+            transform: translateY(-5px);
+            background: #F0F2FF;
+            box-shadow: 0 10px 20px rgba(124, 77, 255, 0.2);
+        }
+
+        .signature-name {
+            font-size: 1.3rem;
+            color: var(--secondary);
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .signature-title {
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        @keyframes jumpAnimation {
+            0% {
+                transform: translateY(0) scale(1);
+            }
+
+            100% {
+                transform: translateY(-10px) scale(1.05);
+            }
+        }
+
+        /* Photo Gallery Section */
+        .photo-section {
+            background: white;
+            border-radius: var(--radius);
+            padding: 35px;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(0, 0, 0, 0.03);
+            transition: var(--transition);
+            height: fit-content;
+        }
+
+        .photo-section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .gallery-container {
+            width: 100%;
+            border-radius: 15px;
+            overflow: hidden;
+            margin-top: 10px;
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        .gallery-main {
+            width: 100%;
+            height: 300px;
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .main-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        /* থাম্বনেইল স্টাইল - রেশিও ঠিক করা */
+        .gallery-thumbnails {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .thumbnail {
+            width: 100%;
+            height: 120px;
+            border-radius: 10px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+            border: 3px solid transparent;
+            background-color: #f5f5f5;
+        }
+
+        /* ছবি রেশিও ঠিক করার জন্য */
+        .thumbnail-img-container {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .thumbnail-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .thumbnail:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .thumbnail.active {
+            border-color: var(--primary);
+            transform: translateY(-5px);
+        }
+
+        .thumbnail:hover .thumbnail-img {
+            transform: scale(1.1);
+        }
+
+        .photo-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 8px;
+            font-size: 0.9rem;
+            text-align: center;
+            transform: translateY(100%);
+            transition: var(--transition);
+        }
+
+        .thumbnail:hover .photo-caption {
+            transform: translateY(0);
+        }
+
+        .gallery-instruction {
+            background: #F0F7FF;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 15px;
+            color: #333;
+            font-size: 1rem;
+            border-left: 4px solid var(--accent);
+        }
+
+        /* Decorative Elements */
+        .decoration {
+            position: absolute;
+            z-index: -1;
+        }
+
+        .balloon {
+            width: 60px;
+            height: 70px;
+            border-radius: 50%;
+            position: absolute;
+            animation: float 8s ease-in-out infinite;
+        }
+
+        .balloon1 {
+            background: linear-gradient(135deg, #FF4081, #FF80AB);
+            top: 10%;
+            left: 5%;
+            animation-delay: 0s;
+        }
+
+        .balloon2 {
+            background: linear-gradient(135deg, #7C4DFF, #B388FF);
+            top: 15%;
+            right: 7%;
+            animation-delay: 1s;
+        }
+
+        .balloon3 {
+            background: linear-gradient(135deg, #00BCD4, #80DEEA);
+            bottom: 20%;
+            left: 8%;
+            animation-delay: 2s;
+        }
+
+        .balloon-string {
+            position: absolute;
+            width: 2px;
+            height: 70px;
+            background: #aaa;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-20px) rotate(5deg);
+            }
+        }
+
+        /* Cake Animation */
+        .cake-container {
+            display: flex;
+            justify-content: center;
+            margin: 25px 0 35px;
+        }
+
+        .cake {
+            position: relative;
+            width: 180px;
+            height: 100px;
+        }
+
+        .cake-layer {
+            position: absolute;
+            width: 180px;
+            height: 40px;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .layer-1 {
+            bottom: 0;
+            background: #FFCDD2;
+            z-index: 1;
+        }
+
+        .layer-2 {
+            bottom: 30px;
+            background: #F8BBD0;
+            width: 150px;
+            left: 15px;
+            z-index: 2;
+        }
+
+        .layer-3 {
+            bottom: 60px;
+            background: #F48FB1;
+            width: 120px;
+            left: 30px;
+            z-index: 3;
+        }
+
+        .candle {
+            position: absolute;
+            width: 10px;
+            height: 40px;
+            background: linear-gradient(to bottom, #FF9800, #FF5722);
+            border-radius: 5px;
+            bottom: 100px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 4;
+        }
+
+        .flame {
+            position: absolute;
+            width: 20px;
+            height: 30px;
+            background: linear-gradient(to bottom, #FFEB3B, #FF9800);
+            border-radius: 50% 50% 20% 20%;
+            bottom: 140px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: flicker 0.8s infinite alternate;
+            z-index: 5;
+        }
+
+        @keyframes flicker {
+            0% {
+                transform: translateX(-50%) scale(1);
+                opacity: 0.9;
+            }
+
+            100% {
+                transform: translateX(-50%) scale(1.1);
+                opacity: 1;
+            }
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .modal.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 500px;
+            width: 90%;
+            position: relative;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+            animation: modalAppear 0.5s ease-out;
+            text-align: center;
+        }
+
+        @keyframes modalAppear {
+            0% {
+                transform: scale(0.7) translateY(50px);
+                opacity: 0;
+            }
+
+            100% {
+                transform: scale(1) translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .modal-title {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .modal-message {
+            font-size: 1.4rem;
+            line-height: 1.6;
+            color: #333;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #FFF9FB;
+            border-radius: 10px;
+            border-left: 5px solid var(--primary);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 20px;
+            right: 25px;
+            color: #777;
+            font-size: 2rem;
+            cursor: pointer;
+            transition: var(--transition);
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+        }
+
+        .modal-close:hover {
+            color: var(--primary);
+            background: #f5f5f5;
+            transform: rotate(90deg);
+        }
+
+        /* Photo Modal */
+        .photo-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 1001;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .photo-modal.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        .photo-modal-content {
+            max-width: 90%;
+            max-height: 90%;
+            position: relative;
+        }
+
+        .photo-modal-image {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        .close-photo-modal {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: white;
+            font-size: 3rem;
+            cursor: pointer;
+            z-index: 1002;
+            transition: var(--transition);
+        }
+
+        .close-photo-modal:hover {
+            color: var(--primary);
+            transform: scale(1.1);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: #666;
+            font-size: 1rem;
+            margin-top: 30px;
+            border-top: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .footer p {
+            margin-bottom: 10px;
+        }
+
+        .hearts {
+            color: var(--primary);
+            font-size: 1.2rem;
+        }
+
+        /* Mobile Responsive Styles */
+        @media (max-width: 992px) {
+            .main-content {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .birthday-title {
+                font-size: 2.3rem;
+            }
+
+            .balloon {
+                display: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+
+            .header {
+                padding: 30px 15px;
+            }
+
+            .birthday-title {
+                font-size: 2rem;
+            }
+
+            .card-section,
+            .photo-section {
+                padding: 25px;
+            }
+
+            .section-title {
+                font-size: 1.6rem;
+            }
+
+            .message {
+                font-size: 1.1rem;
+            }
+
+            .gallery-main {
+                height: 250px;
+            }
+
+            .thumbnail {
+                height: 100px;
+            }
+
+            .signatures {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .signature-box {
+                min-width: 100%;
+            }
+
+            .birth-date {
+                padding: 10px 20px;
+                font-size: 1rem;
+            }
+
+            .modal-content {
+                padding: 30px 20px;
+                width: 95%;
+            }
+
+            .modal-message {
+                font-size: 1.2rem;
+                padding: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .birthday-title {
+                font-size: 1.8rem;
+            }
+
+            .birth-date {
+                font-size: 0.9rem;
+                padding: 8px 15px;
+            }
+
+            .card-section,
+            .photo-section {
+                padding: 20px;
+            }
+
+            .message {
+                font-size: 1rem;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            .gallery-main {
+                height: 200px;
+            }
+
+            .thumbnail {
+                height: 80px;
+            }
+
+            .gallery-thumbnails {
+                gap: 10px;
+            }
+
+            .cake {
+                width: 150px;
+                height: 90px;
+            }
+
+            .cake-layer {
+                width: 150px;
+                height: 35px;
+            }
+
+            .layer-2 {
+                width: 130px;
+                left: 10px;
+            }
+
+            .layer-3 {
+                width: 110px;
+                left: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Decorative Balloons -->
+    <div class="decoration balloon balloon1">
+        <div class="balloon-string"></div>
+    </div>
+    <div class="decoration balloon balloon2">
+        <div class="balloon-string"></div>
+    </div>
+    <div class="decoration balloon balloon3">
+        <div class="ballony-string"></div>
+    </div>
+
+    <!-- Signature Modals -->
+    <div class="modal" id="musfiqModal">
+        <div class="modal-content">
+            <div class="modal-close" id="closeMusfiqModal">&times;</div>
+            <h2 class="modal-title">Musfiq Ayon</h2>
+            <div class="modal-message">
+                Q Re Laude, কি ভাবছিস ভুলে গেছি ?
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="amranModal">
+        <div class="modal-content">
+            <div class="modal-close" id="closeAmranModal">&times;</div>
+            <h2 class="modal-title">MD Amran</h2>
+            <div class="modal-message">
+                কিরে মামু পয়দা হয়েই গেলি ?
+            </div>
+        </div>
+    </div>
+
+    <!-- Photo Modal -->
+    <div class="photo-modal" id="photoModal">
+        <div class="close-photo-modal" id="closePhotoModal">&times;</div>
+        <div class="photo-modal-content">
+            <img class="photo-modal-image" id="modalImage" src="" alt="বড় ছবি">
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <h1 class="birthday-title">শুভ জন্মদিন <span class="name-highlight">আফিয়া আক্তার সৌরভী</span></h1>
+            <p style="font-size: 1.3rem; color: #666; margin-bottom: 20px;">Musfiq Ayon ও MD Amran-এর পক্ষ থেকে আন্তরিক
+                শুভেচ্ছা</p>
+
+            <div class="birth-date">
+                <i class="fas fa-birthday-cake"></i> জন্ম তারিখ: ২২ জানুয়ারি, ২০০৬
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Birthday Card Section -->
+            <section class="card-section">
+                <h2 class="section-title">বিশেষ শুভেচ্ছা কার্ড</h2>
+
+                <!-- Cake Animation -->
+                <div class="cake-container">
+                    <div class="cake">
+                        <div class="cake-layer layer-1"></div>
+                        <div class="cake-layer layer-2"></div>
+                        <div class="cake-layer layer-3"></div>
+                        <div class="candle"></div>
+                        <div class="flame"></div>
+                    </div>
+                </div>
+
+                <div class="birthday-card">
+                    <div class="message">
+                        প্রিয় সৌরভী,
+                        <br><br>
+                        তোর জন্মদিনে আমাদের হৃদয়ের গভীর থেকে অনেক অনেক শুভেচ্ছা! 🎉💖
+                        এই বিশেষ দিনটা তোর জীবনে ভরে উঠুক আনন্দ, সাফল্য আর অফুরন্ত ভালোবাসায়।
+                        <br><br>
+                        আমরা চাই তুই সব সময় হাসিখুশি থাকিস, তোর সব স্বপ্ন একে একে পূরণ হোক, আর জীবনের প্রতিটা মুহূর্ত
+                        মন খুলে উপভোগ করিস। তোর
+                        সামনে একটা দারুণ উজ্জ্বল ভবিষ্যৎ অপেক্ষা করছে—এই কামনাই করি আমরা দুজন।
+                        <br><br>
+                        অনেক অনেক ভালোবাসা রইল তোর জন্য! 🥰✨
+                    </div>
+
+                    <div class="signatures">
+                        <div class="signature-box jumping" id="musfiqBtn">
+                            <div class="signature-name">Musfiq Ayon</div>
+                            <div class="signature-title">ক্লিক কর এনো!</div>
+                        </div>
+
+                        <div class="signature-box jumping" id="amranBtn">
+                            <div class="signature-name">MD Amran</div>
+                            <div class="signature-title">ক্লিক কর এনো!</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Photo Gallery Section -->
+            <section class="photo-section">
+                <h2 class="section-title">বিশেষ ছবি গ্যালারি</h2>
+
+                <div class="gallery-container">
+                    <div class="gallery-main">
+                        <img class="main-image" id="mainImage" src="1.jpg" alt="বিশেষ ছবি ১">
+                    </div>
+
+                    <div class="gallery-thumbnails">
+                        <div class="thumbnail active" data-image="1.jpg" data-caption="সৌরভীর জন্মদিনের বিশেষ মুহূর্ত">
+                            <div class="thumbnail-img-container">
+                                <img class="thumbnail-img" src="1.jpg" alt="ছবি ১">
+                            </div>
+                            <div class="photo-caption">ছবি ১ - জন্মদিনের আনন্দ</div>
+                        </div>
+
+                        <div class="thumbnail" data-image="2.jpg" data-caption="জন্মদিনের আনন্দের মুহূর্ত">
+                            <div class="thumbnail-img-container">
+                                <img class="thumbnail-img" src="2.jpg" alt="ছবি ২">
+                            </div>
+                            <div class="photo-caption">ছবি ২ - বিশেষ মুহূর্ত</div>
+                        </div>
+
+                        <div class="thumbnail" data-image="3.jpg" data-caption="শুভ জন্মদিন সৌরভী">
+                            <div class="thumbnail-img-container">
+                                <img class="thumbnail-img" src="3.jpg" alt="ছবি ৩">
+                            </div>
+                            <div class="photo-caption">ছবি ৩ - শুভেচ্ছা</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-instruction">
+                    <i class="fas fa-info-circle" style="color: var(--accent); margin-right: 8px;"></i>
+                    ছবিগুলো দেখতে থাম্বনেইলে ক্লিক করুন। বড় করে দেখতে ছবির উপর ক্লিক করুন। বাটনগুলোতে ক্লিক করলে বিশেষ
+                    বার্তা দেখতে পাবেন!
+                </div>
+            </section>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>এই বিশেষ জন্মদিনের ওয়েবসাইটটি তৈরি করেছেন Musfiq Ayon ও MD Amran</p>
+            <p>© ২০২৪ | আফিয়া আক্তার সৌরভীর জন্মদিনের শুভেচ্ছা</p>
+            <div class="hearts">❤️ ❤️ ❤️</div>
+        </footer>
+    </div>
+
+    <script>
+        // থাম্বনেইল ক্লিক ফাংশন
+        const thumbnails = document.querySelectorAll('.thumbnail');
+        const mainImage = document.getElementById('mainImage');
+        const photoModal = document.getElementById('photoModal');
+        const modalImage = document.getElementById('modalImage');
+        const closePhotoModal = document.getElementById('closePhotoModal');
+
+        // থাম্বনেইল ক্লিক করে মেইন ইমেজ পরিবর্তন
+        thumbnails.forEach(thumbnail => {
+            thumbnail.addEventListener('click', function () {
+                const imageSrc = this.getAttribute('data-image');
+                const caption = this.getAttribute('data-caption');
+
+                // মেইন ইমেজ পরিবর্তন
+                mainImage.src = imageSrc;
+
+                // সব থাম্বনেইল থেকে active ক্লাস সরানো
+                thumbnails.forEach(thumb => {
+                    thumb.classList.remove('active');
+                });
+
+                // ক্লিক করা থাম্বনেইলে active ক্লাস যোগ
+                this.classList.add('active');
+
+                // কেকের মোমবাতি নিভানো এফেক্ট
+                const flame = document.querySelector('.flame');
+                flame.style.animation = 'none';
+                flame.style.opacity = '0.7';
+
+                // কার্ডে বিশেষ বার্তা
+                const message = document.querySelector('.message');
+                message.innerHTML = `
+                    প্রিয় সৌরভী,<br><br>
+                    ছবিগুলো দেখার জন্য ধন্যবাদ! আশা করি তোমার ভালো লেগেছে।<br><br>
+                    <span style="color: var(--primary); font-weight: 600;">"${caption}"</span><br><br>
+                    তোমার জন্মদিনে আমাদের বিশেষ শুভেচ্ছা। আজকের দিনটি যেন তোমার জীবনের সবচেয়ে সুন্দর দিনগুলোর একটি হয়। তোমার সকল স্বপ্ন পূরণ হোক, এবং জীবনের প্রতি পদক্ষেপে তুমি সাফল্য লাভ করো।<br><br>
+                    <span style="color: var(--secondary); font-weight: 600;">জন্মদিনের অনেক অনেক শুভেচ্ছা!</span>
+                `;
+
+                // ছবি পরিবর্তনের এনিমেশন
+                mainImage.style.transform = 'scale(0.9)';
+                setTimeout(() => {
+                    mainImage.style.transform = 'scale(1)';
+                    mainImage.style.transition = 'transform 0.5s ease';
+                }, 50);
+
+                // কনফেটি এফেক্ট
+                createConfetti();
+            });
+        });
+
+        // মেইন ইমেজ ক্লিক করে মোডাল খোলা
+        mainImage.addEventListener('click', function () {
+            modalImage.src = this.src;
+            photoModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        // ফটো মোডাল বন্ধ করা
+        closePhotoModal.addEventListener('click', function () {
+            photoModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        });
+
+        // ফটো মোডালের বাইরে ক্লিক করলে বন্ধ
+        photoModal.addEventListener('click', function (e) {
+            if (e.target === photoModal) {
+                photoModal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Musfiq Ayon মোডাল
+        const musfiqBtn = document.getElementById('musfiqBtn');
+        const musfiqModal = document.getElementById('musfiqModal');
+        const closeMusfiqModal = document.getElementById('closeMusfiqModal');
+
+        musfiqBtn.addEventListener('click', function () {
+            musfiqModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+
+            // লাফানো বন্ধ করা
+            this.classList.remove('jumping');
+
+            // বিশেষ এনিমেশন
+            this.style.animation = 'none';
+            this.style.transform = 'scale(0.95)';
+            setTimeout(() => {
+                this.style.transform = 'scale(1)';
+                this.style.transition = 'transform 0.3s ease';
+            }, 300);
+        });
+
+        closeMusfiqModal.addEventListener('click', function () {
+            musfiqModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+
+            // আবার লাফানো শুরু
+            musfiqBtn.classList.add('jumping');
+        });
+
+        musfiqModal.addEventListener('click', function (e) {
+            if (e.target === musfiqModal) {
+                musfiqModal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+
+                // আবার লাফানো শুরু
+                musfiqBtn.classList.add('jumping');
+            }
+        });
+
+        // MD Amran মোডাল
+        const amranBtn = document.getElementById('amranBtn');
+        const amranModal = document.getElementById('amranModal');
+        const closeAmranModal = document.getElementById('closeAmranModal');
+
+        amranBtn.addEventListener('click', function () {
+            amranModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+
+            // লাফানো বন্ধ করা
+            this.classList.remove('jumping');
+
+            // বিশেষ এনিমেশন
+            this.style.animation = 'none';
+            this.style.transform = 'scale(0.95)';
+            setTimeout(() => {
+                this.style.transform = 'scale(1)';
+                this.style.transition = 'transform 0.3s ease';
+            }, 300);
+        });
+
+        closeAmranModal.addEventListener('click', function () {
+            amranModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+
+            // আবার লাফানো শুরু
+            amranBtn.classList.add('jumping');
+        });
+
+        amranModal.addEventListener('click', function (e) {
+            if (e.target === amranModal) {
+                amranModal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+
+                // আবার লাফানো শুরু
+                amranBtn.classList.add('jumping');
+            }
+        });
+
+        // কনফেটি এফেক্ট তৈরি
+        function createConfetti() {
+            const confettiContainer = document.querySelector('.header');
+            const confetti = document.createElement('div');
+            confetti.innerHTML = '🎉 🎊 🎈';
+            confetti.style.position = 'absolute';
+            confetti.style.top = '0';
+            confetti.style.left = '0';
+            confetti.style.width = '100%';
+            confetti.style.textAlign = 'center';
+            confetti.style.fontSize = '2rem';
+            confetti.style.padding = '20px';
+            confetti.style.zIndex = '10';
+            confetti.style.animation = 'fadeOut 2s forwards';
+            document.body.appendChild(confetti);
+
+            // CSS এনিমেশন যোগ
+            const style = document.createElement('style');
+            if (!document.querySelector('#confettiStyle')) {
+                style.id = 'confettiStyle';
+                style.innerHTML = `
+                    @keyframes fadeOut {
+                        0% { opacity: 1; transform: translateY(0); }
+                        100% { opacity: 0; transform: translateY(20px); }
+                    }
+                `;
+                document.head.appendChild(style);
+            }
+
+            // কনফেটি সরানো
+            setTimeout(() => {
+                confetti.remove();
+            }, 2000);
+        }
+
+        // ছবি লোড error হ্যান্ডলিং - ছবি না থাকলে ডিফল্ট ছবি দেখাবে
+        function handleImageError(img) {
+            img.onerror = null;
+
+            // বিভিন্ন ধরণের ডিফল্ট জন্মদিনের ছবি
+            const defaultImages = [
+                'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80',
+                'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80',
+                'https://images.unsplash.com/photo-1527489377706-5bf97e608852?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'
+            ];
+
+            // র‍্যান্ডম ডিফল্ট ছবি নির্বাচন
+            const randomIndex = Math.floor(Math.random() * defaultImages.length);
+            img.src = defaultImages[randomIndex];
+            img.alt = 'ডিফল্ট জন্মদিনের ছবি';
+        }
+
+        // সব ছবির জন্য error হ্যান্ডলিং সেটআপ
+        window.addEventListener('load', function () {
+            const images = document.querySelectorAll('img');
+            images.forEach((img, index) => {
+                // প্রতিটি img element এর জন্য error হ্যান্ডলার যোগ
+                img.addEventListener('error', function () {
+                    handleImageError(this);
+                });
+
+                // মোবাইল ডিভাইসে ছবি লোডিং optimize
+                if (index > 0) { // প্রথম ছবি বাদে
+                    img.loading = 'lazy';
+                }
+            });
+
+            // স্বাগতম বার্তা
+            setTimeout(() => {
+                alert("আফিয়া আক্তার সৌরভীর জন্মদিনের ওয়েবসাইটে স্বাগতম!\n\nMusfiq Ayon এবং MD Amran-এর পক্ষ থেকে বিশেষ শুভেচ্ছা!\n\nলাফানো বাটনে ক্লিক করলে মজার বার্তা দেখতে পাবেন!");
+            }, 1000);
+
+            // বাটনে লাফানো এনিমেশন টগল
+            setInterval(() => {
+                const buttons = document.querySelectorAll('.signature-box');
+                buttons.forEach(btn => {
+                    if (!btn.classList.contains('jumping')) {
+                        btn.classList.add('jumping');
+                    }
+                });
+            }, 5000);
+        });
+
+        // মোবাইল ডিভাইস ডিটেক্ট করে আলাদা মেসেজ
+        if (/Mobi|Android/i.test(navigator.userAgent)) {
+            document.addEventListener('DOMContentLoaded', function () {
+                const instruction = document.querySelector('.gallery-instruction');
+                if (instruction) {
+                    instruction.innerHTML = '<i class="fas fa-info-circle" style="color: var(--accent); margin-right: 8px;"></i> ছবিগুলো দেখতে থাম্বনেইলে টাচ করুন। বড় করে দেখতে ছবির উপর টাচ করুন। লাফানো বাটনে টাচ করলে মজার বার্তা দেখতে পাবেন!';
+                }
+            });
+        }
+    </script>
+</body>
+
+</html>
